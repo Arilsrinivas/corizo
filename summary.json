@@ -1,0 +1,26 @@
+{
+  "rows_used": 5987,
+  "features_used": [
+    "danceability",
+    "energy",
+    "loudness",
+    "speechiness",
+    "acousticness",
+    "instrumentalness",
+    "liveness",
+    "valence",
+    "tempo",
+    "duration_ms",
+    "key",
+    "mode"
+  ],
+  "kmeans_k": 6,
+  "outputs": {
+    "cleaned_dataset": "outputs\\clean_spotify.csv",
+    "plots_dir": "outputs\\plots",
+    "corr_heatmap": "outputs\\plots\\corr_heatmap.png",
+    "pca_overall": "outputs\\plots\\pca_clusters_overall.png",
+    "pca_by_genre": "outputs\\plots\\pca_by_genre.png",
+    "recommendations": "outputs\\recommendations.csv"
+  }
+}
